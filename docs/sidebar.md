@@ -38,7 +38,7 @@
   - [logback.xml JSON 로그에 PID 주입](springboot/logback-pid.md)
   - [Logback ERROR/TID 조건부 JSON 출력](springboot/logback-conditional-json.md)
   - [Logback 코드 내부 값을 JSON으로 출력](springboot/logback-internal-values.md)
-  - [Logback 커스텀 레벨 컨버터 구현 (static final + 시스템 프로퍼티)](springboot/logback-custom-level-converter-impl.md)
+  - [Logback 강제 레벨 컨버터 구현 (log.level.force)](springboot/logback-custom-level-converter-impl.md)
 - CI/CD
   - [CI/CD 개요](cicd/overview.md)
   - [CI 파이프라인 (Jenkins)](cicd/ci-jenkins.md)
