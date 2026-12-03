@@ -46,6 +46,7 @@
   - [Logback ERROR/TID 조건부 JSON 출력](springboot/logback-conditional-json.md)
   - [Logback 코드 내부 값을 JSON으로 출력](springboot/logback-internal-values.md)
   - [Logback 강제 레벨 컨버터 구현 (log.level.force)](springboot/logback-custom-level-converter-impl.md)
+  - [Logback 에러 등급(E1·E2·E3) 세분화 설계](springboot/logback-error-grade-design.md)
 - CI/CD
   - [CI/CD 개요](cicd/overview.md)
   - [CI 파이프라인 (Jenkins)](cicd/ci-jenkins.md)

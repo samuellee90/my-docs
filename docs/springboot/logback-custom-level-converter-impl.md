@@ -7,6 +7,8 @@
 > 분기는 **컨버터 클래스 안에서** 시스템 프로퍼티를 읽어 판단하고,
 > Console Appender의 encoder 패턴은 변환어 하나(`%forceLevel`)만 사용합니다.
 >
+> 후속 설계: [Logback 에러 등급(E1·E2·E3) 세분화 설계](springboot/logback-error-grade-design.md)
+>
 > 함께 보면 좋은 문서
 > - [Logback 커스텀 레벨 컨버터 + 시스템 프로퍼티 검토](java/logback-custom-level-converter.md)
 > - [Java 컴파일 과정 & 런타임 실행 과정](java/java-compile-runtime.md)
