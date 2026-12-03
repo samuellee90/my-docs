@@ -9,6 +9,7 @@
 - Observability
   - [Prometheus Spark 메트릭 수집 파악하기](observability/prometheus-spark-metrics.md)
   - [OpenSearch 인덱스 필드 타입 충돌 해결](observability/opensearch-index-conflict.md)
+  - [K8s nginx 로그 stdout + Prometheus 메트릭 (이상치 탐지)](observability/nginx-k8s-logs-metrics.md)
 - Linux / DevOps
   - [Fluent Bit → OpenSearch → Grafana](linux/grafana-1.md)
   - [Grafana 대시보드 - OpenSearch + Prometheus](linux/grafana-2.md)
