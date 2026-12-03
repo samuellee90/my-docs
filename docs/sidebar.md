@@ -7,9 +7,15 @@
 - Kubernetes
   - [핵심 가이드](kubernetes/k8s-core.md)
 - Observability
-  - [Prometheus Spark 메트릭 수집 파악하기](observability/prometheus-spark-metrics.md)
-  - [OpenSearch 인덱스 필드 타입 충돌 해결](observability/opensearch-index-conflict.md)
-  - [K8s nginx 로그 stdout + Prometheus 메트릭 (이상치 탐지)](observability/nginx-k8s-logs-metrics.md)
+  - 로그 (Logging)
+    - [OpenSearch 인덱스 필드 타입 충돌 해결](observability/opensearch-index-conflict.md)
+  - 메트릭 (Metrics)
+    - [Prometheus Spark 메트릭 수집 파악하기](observability/prometheus-spark-metrics.md)
+  - K8s nginx 모니터링
+    - [개요 & 적용 순서](observability/nginx/overview.md)
+    - [① access.log → stdout 출력](observability/nginx/logs-stdout.md)
+    - [② Prometheus 메트릭 (사이드카)](observability/nginx/prometheus-metrics.md)
+    - [③ Grafana 이상치 탐지](observability/nginx/grafana-anomaly.md)
 - Linux / DevOps
   - [Fluent Bit → OpenSearch → Grafana](linux/grafana-1.md)
   - [Grafana 대시보드 - OpenSearch + Prometheus](linux/grafana-2.md)
